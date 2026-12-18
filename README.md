@@ -1,1 +1,2 @@
-# This is note written while taking the Geez Tech Security Tester course.
+# gtst_course
+ [This is note written while taking the Geez Tech Security Tester course.]
